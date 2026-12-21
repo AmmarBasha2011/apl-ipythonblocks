@@ -1,0 +1,20 @@
+{
+  "name": "ipythonblocks",
+  "package": "ipythonblocks",
+  "version": "1.0.0",
+  "title": "مكتبة ipythonblocks للغة APL",
+  "description": "مكتبة ipythonblocks للغة APL. كلمات عربية للغة APL تلف حزمة ipythonblocks.",
+  "entry": "ipythonblocks_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ipythonblocks"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ipythonblocks"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ipythonblocks"
+}
