@@ -1,3 +1,5 @@
+Last updated: 2026-12-21
+
 # مكتبة ipythonblocks للغة APL
 
 مكتبة ipythonblocks للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `ipythonblocks`.
